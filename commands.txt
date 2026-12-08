@@ -1,0 +1,19 @@
+initialization of alembic
+
+--> pip freeze > to see all the packagaes in the environment
+
+1> alembic init alembic --> initialization of alembic
+--> This will create alembic folder(mainly env.py) and alembic.ini
+
+> Change alembic.ini with the database url
+> change env.py with the imports and target_metadata = Base.meta_data
+
+> Alembic runs seperately and fastapi will run seperately
+
+2> alembic revision --autogenerate -m "initial migration" --> this will generate the version file
+
+3> alembic upgrade head > all the changes will get sync with db
+
+4> alembic downgrade -1 > for downgrading one step
+
+5> alembic history > to see the history of what we did
